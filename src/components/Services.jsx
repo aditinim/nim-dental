@@ -15,7 +15,6 @@ import sensitivity from "../assets/sensitivity.jpg"
 
 // import braces from "../assets/braces_ai.png"
 // import denture from "../assets/denture_ai.png"
-// import depigmentation from "../assets/depigmentation_ai.png"
 // import filling from "../assets/filling_ai.png"
 // import kids from "../assets/kids_ai.png"
 // import RTC from "../assets/rtc_ai.png"
